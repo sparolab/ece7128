@@ -278,13 +278,24 @@
         "김재형"
       ],
       "paperId": "vision-d29a116798",
-      "url": "",
+      "url": "https://flashcy.github.io/spa-int/",
       "editHash": "0578acacc625f63cf0248cb9ea9879787a1e53b6840a95db43552d3d1e662ea7",
       "paperTitle": "SuGaR: Surface-Aligned Gaussian Splatting for Efficient 3D Mesh Reconstruction and High-Quality Mesh Rendering",
       "createdAt": "2026-10-28T07:54:19.199Z",
       "proposalUrl": "https://www.youtube.com/watch?v=03o1lZfPHXU",
       "legacyProjectUrl": "https://www.youtube.com/watch?v=03o1lZfPHXU",
-      "proposalImportedAt": "2026-11-23T09:07:57.920Z"
+      "proposalImportedAt": "2026-11-23T09:07:57.920Z",
+      "submissionHistory": [
+        {
+          "type": "project",
+          "previousUrl": "",
+          "url": "https://flashcy.github.io/spa-int/",
+          "submitter": "김찬영",
+          "at": "2026-12-03T04:30:32.975Z"
+        }
+      ],
+      "projectSubmittedAt": "2026-12-03T04:30:32.975Z",
+      "projectUpdatedAt": "2026-12-03T04:30:32.975Z"
     },
     {
       "id": "38e1cf12-6826-47ef-993c-f8198d600ea5",
