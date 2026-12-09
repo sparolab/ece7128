@@ -373,7 +373,7 @@
         "이상현"
       ],
       "paperId": "add-mast3r-slam-2025",
-      "url": "",
+      "url": "https://min000914.github.io/Spatial-Intelligence_mast3r-slam/",
       "editHash": "cbecba46288c1a8bb4ae2ac45c5598a2f65a6c6ff37d1d0c9fb262691fb66dcf",
       "paperTitle": "MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors",
       "createdAt": "2026-11-03T07:56:44.881Z",
@@ -385,10 +385,19 @@
           "url": "https://youtu.be/GRj_x-Hpvb0",
           "submitter": "민창기",
           "at": "2026-11-28T12:13:32.958Z"
+        },
+        {
+          "type": "project",
+          "previousUrl": "",
+          "url": "https://min000914.github.io/Spatial-Intelligence_mast3r-slam/",
+          "submitter": "민창기",
+          "at": "2026-12-09T08:12:41.122Z"
         }
       ],
       "proposalSubmittedAt": "2026-11-28T12:13:32.958Z",
-      "proposalUpdatedAt": "2026-11-28T12:13:32.958Z"
+      "proposalUpdatedAt": "2026-11-28T12:13:32.958Z",
+      "projectSubmittedAt": "2026-12-09T08:12:41.122Z",
+      "projectUpdatedAt": "2026-12-09T08:12:41.122Z"
     },
     {
       "id": "7053db5e-0919-4af6-b0b5-cf6c7b59ff9f",
