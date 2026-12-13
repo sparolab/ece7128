@@ -237,13 +237,24 @@
         "박도희"
       ],
       "paperId": "vision-affaba2174",
-      "url": "",
+      "url": "https://dohee02.github.io/tof-splatting/",
       "editHash": "1f2bf4bf85a32af884f7e0868333addc874d9f33d8f04c9e727fdabf198de499",
       "paperTitle": "ToF-Splatting: Dense SLAM using Sparse Time-of-Flight Depth and Multi-Frame Integration",
       "createdAt": "2026-10-28T05:18:35.116Z",
       "proposalUrl": "https://youtu.be/FcMiJN5nqOk",
       "legacyProjectUrl": "https://youtu.be/FcMiJN5nqOk",
-      "proposalImportedAt": "2026-11-23T09:07:57.920Z"
+      "proposalImportedAt": "2026-11-23T09:07:57.920Z",
+      "submissionHistory": [
+        {
+          "type": "project",
+          "previousUrl": "",
+          "url": "https://dohee02.github.io/tof-splatting/",
+          "submitter": "박도희",
+          "at": "2026-12-13T14:36:40.387Z"
+        }
+      ],
+      "projectSubmittedAt": "2026-12-13T14:36:40.387Z",
+      "projectUpdatedAt": "2026-12-13T14:36:40.387Z"
     },
     {
       "id": "bf6347df-e8c6-4651-914b-d39ae9b3c7b7",
