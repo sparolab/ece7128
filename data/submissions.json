@@ -221,13 +221,24 @@
         "김보메나"
       ],
       "paperId": "add-slam-former-2026",
-      "url": "",
+      "url": "https://slam-former-ablation-lab.courteouspitch32.chatgpt.site/",
       "editHash": "eb70b4ced4b65015050b1f24e0f87a94356c17cf2e52c466ea2d4c8379175bea",
       "paperTitle": "SLAM-Former: Putting SLAM into One Transformer",
       "createdAt": "2026-10-27T13:22:47.393Z",
       "proposalUrl": "https://youtu.be/h7Bib6qdU9Q",
       "legacyProjectUrl": "https://youtu.be/h7Bib6qdU9Q",
-      "proposalImportedAt": "2026-11-23T09:07:57.920Z"
+      "proposalImportedAt": "2026-11-23T09:07:57.920Z",
+      "submissionHistory": [
+        {
+          "type": "project",
+          "previousUrl": "",
+          "url": "https://slam-former-ablation-lab.courteouspitch32.chatgpt.site/",
+          "submitter": "김보메나",
+          "at": "2026-12-13T14:42:43.507Z"
+        }
+      ],
+      "projectSubmittedAt": "2026-12-13T14:42:43.507Z",
+      "projectUpdatedAt": "2026-12-13T14:42:43.507Z"
     },
     {
       "id": "f41fb4ee-917e-4200-be3f-adab63287a83",
