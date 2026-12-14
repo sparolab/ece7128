@@ -354,13 +354,24 @@
         "윤승희"
       ],
       "paperId": "LAB-90a5b9d1d8",
-      "url": "",
+      "url": "https://shyun-28.github.io/msa-keyframe/",
       "editHash": "913c1d534652bbf664a40500c781a61ef0bf0ddc7840255574373fe434012af2",
       "paperTitle": "A Minimal Subset Approach for Informed Keyframe Sampling in Large-Scale SLAM",
       "createdAt": "2026-11-20T04:52:09.251Z",
       "proposalUrl": "https://www.youtube.com/watch?v=yc6Atd3W2_o",
       "legacyProjectUrl": "https://www.youtube.com/watch?v=yc6Atd3W2_o",
-      "proposalImportedAt": "2026-11-23T09:07:57.920Z"
+      "proposalImportedAt": "2026-11-23T09:07:57.920Z",
+      "submissionHistory": [
+        {
+          "type": "project",
+          "previousUrl": "",
+          "url": "https://shyun-28.github.io/msa-keyframe/",
+          "submitter": "윤승희",
+          "at": "2026-12-14T08:45:39.977Z"
+        }
+      ],
+      "projectSubmittedAt": "2026-12-14T08:45:39.977Z",
+      "projectUpdatedAt": "2026-12-14T08:45:39.977Z"
     },
     {
       "id": "d5c54cc0-e764-42b9-a256-853c7af5d7c8",
