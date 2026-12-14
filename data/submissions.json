@@ -381,7 +381,7 @@
         "이민호"
       ],
       "paperId": "student-2ff1da9fb972c1f73bc4a005",
-      "url": "",
+      "url": "https://elegant-heliotrope-fd700e.netlify.app/",
       "editHash": "61b98e60494b1e1e6d4dd61e7765cecc361ebddf921d1bf6290e299e97012fb8",
       "paperTitle": "SysNav: Multi-Level Systematic Cooperation Enables Real-World, Cross-Embodiment Object Navigation",
       "createdAt": "2026-10-29T10:10:31.011Z",
@@ -393,10 +393,19 @@
           "url": "https://www.youtube.com/watch?v=hwzq-lwX56U",
           "submitter": "백운영",
           "at": "2026-11-23T09:46:29.997Z"
+        },
+        {
+          "type": "project",
+          "previousUrl": "",
+          "url": "https://elegant-heliotrope-fd700e.netlify.app/",
+          "submitter": "이민호",
+          "at": "2026-12-14T21:10:48.271Z"
         }
       ],
       "proposalSubmittedAt": "2026-11-23T09:46:29.997Z",
-      "proposalUpdatedAt": "2026-11-23T09:46:29.997Z"
+      "proposalUpdatedAt": "2026-11-23T09:46:29.997Z",
+      "projectSubmittedAt": "2026-12-14T21:10:48.271Z",
+      "projectUpdatedAt": "2026-12-14T21:10:48.271Z"
     },
     {
       "id": "b4b71686-ed8b-4319-a9a1-55af92093fe7",
