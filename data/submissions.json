@@ -275,7 +275,7 @@
         "한지현"
       ],
       "paperId": "student-4319387949963783f088f9f3",
-      "url": "",
+      "url": "https://han-jihyun.github.io/hint-vlm-floor/",
       "editHash": "9ed573956cbdf76ddb138c859a58d627a51203f9774366f856debf28bb9d567f",
       "paperTitle": "Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model",
       "createdAt": "2026-11-13T06:30:03.382Z",
@@ -287,10 +287,19 @@
           "url": "https://youtu.be/iYcXKWJ_W4o",
           "submitter": "한지현",
           "at": "2026-11-24T00:33:55.659Z"
+        },
+        {
+          "type": "project",
+          "previousUrl": "",
+          "url": "https://han-jihyun.github.io/hint-vlm-floor/",
+          "submitter": "한지현",
+          "at": "2026-12-15T08:15:28.820Z"
         }
       ],
       "proposalSubmittedAt": "2026-11-24T00:33:55.659Z",
-      "proposalUpdatedAt": "2026-11-24T00:33:55.659Z"
+      "proposalUpdatedAt": "2026-11-24T00:33:55.659Z",
+      "projectSubmittedAt": "2026-12-15T08:15:28.820Z",
+      "projectUpdatedAt": "2026-12-15T08:15:28.820Z"
     },
     {
       "id": "a98d93e6-7d66-4b0e-bced-5ac506e21872",
